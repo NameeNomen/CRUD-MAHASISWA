@@ -1,0 +1,7 @@
+syntak syntak penting di terminal
+buat model, controller, migration sekaligus pakai php artisan make:model namanya -mcr/ -mc
+kalau mau buat model sama migration doankcukup pakai -m 
+selanjutnya entahlah
+
+kemudian ketika membuat sebuah model kan kita pakainya useFactori maka sisipin ini juga diatas
+use Illuminate\Database\Eloquent\Factories\HasFactory;
