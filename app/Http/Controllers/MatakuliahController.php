@@ -13,7 +13,7 @@ class MatakuliahController extends Controller
     public function index()
     {
         $data = Matakuliah::all();
-        return view('matakuliah.index',['awokawok'=> $data]);
+        return view('matakuliah.index',['wkwk'=> $data]);
     }
     
 

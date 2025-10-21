@@ -37,6 +37,9 @@
                     <a href="{{route('mahasiswa.index') }} "class="block px-4 py-2 rounded hover:bg-gray-200{{request()->routeIs('mahasiswa*') ? 'bg-gray-200 font-semibold' : ''}}">
                         mahasiswa
                     </a> 
+                     <a href="{{route('matakuliah.index') }} "class="block px-4 py-2 rounded hover:bg-gray-200{{request()->routeIs('matakuliah*') ? 'bg-gray-200 font-semibold' : ''}}">
+                        matakuliah
+                    </a> 
                 </nav>
             </aside>
 
